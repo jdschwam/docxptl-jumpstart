@@ -1,0 +1,21 @@
+run_name: Tucson Retail Pad Test
+prompt_file: prompts/location_analysis_prompt.md
+template_file: docx_templates/location-analysis-template.docx
+property_id: P-1007
+api_provider: manual_test
+model_family: manual_test
+output_formats:
+  docx: true
+  markdown: true
+  pdf: false
+branding:
+  logo_path: assets/logos/sample-logo.png
+  theme_name: ameraz-blue
+variables:
+  customer_name: Example Holdings
+  analyst_name: Jane Analyst
+  report_date: 2026-05-05
+  executive_summary_enabled: true
+  demographics_enabled: true
+  competition_enabled: true
+  recommendations_enabled: true
